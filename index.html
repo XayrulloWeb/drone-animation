@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="DroneRoute - avtonom shahar logistikasi va dron orqali yuk yetkazib berish xizmati."
+    />
+    <title>DroneRoute | Avtonom shahar logistikasi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="cinematic-page">
+      <section class="cinematic-scroll" id="cinematic">
+        <div class="pinned-scene">
+          <canvas id="drone-canvas" width="1920" height="1080" aria-label="DroneRoute dron parvozi"></canvas>
+
+          <div class="deep-grid grid-back" aria-hidden="true"></div>
+          <div class="deep-grid grid-front" aria-hidden="true"></div>
+          <div class="floor-glow" aria-hidden="true"></div>
+          <div class="hero-spotlight" aria-hidden="true"></div>
+          <div class="radar-waves" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="building-radar" aria-hidden="true">
+            <span class="building b1"></span>
+            <span class="building b2"></span>
+            <span class="building b3"></span>
+            <span class="building b4"></span>
+            <span class="building b5"></span>
+          </div>
+
+          <div class="loading-layer" id="loading-layer">
+            <span class="loader-ring" aria-hidden="true"></span>
+            <span id="loading-text">Parvoz kadrlari yuklanmoqda 0%</span>
+          </div>
+
+          <header class="scene-brand">
+            <a class="brand" href="#cinematic" aria-label="DroneRoute bosh sahifa">
+              <span class="brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 3 4.5 7.25v8.5L12 20l7.5-4.25v-8.5L12 3Z" />
+                  <path d="M12 11.5 4.7 7.35M12 11.5l7.3-4.15M12 11.5V20" />
+                </svg>
+              </span>
+              <span>DroneRoute</span>
+            </a>
+            <span class="nav-status">Avtonom shahar logistikasi</span>
+          </header>
+
+          <section class="scene scene-hero" aria-label="Intro">
+            <div class="intro-orbit" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="hero-copy">
+              <p>Avtonom shahar logistikasi</p>
+              <h1>DroneRoute</h1>
+              <div class="hero-kicker">Tezkor. Aniq. Avtonom.</div>
+              <div class="hero-subtitle">
+                Posilkalarni tirbandliksiz, kechikishsiz va real vaqt nazorati bilan manzilga yetkazish platformasi.
+              </div>
+            </div>
+            <div class="scroll-cue" aria-hidden="true">
+              <span></span>
+              Pastga
+            </div>
+          </section>
+
+          <section class="scene scene-scan" aria-label="Logistika va tezlik">
+            <div class="metric-stack">
+              <div class="scene-copy compact-copy">
+                <p class="eyebrow">Fikr tezligidagi logistika</p>
+                <p>
+                  DroneRoute buyurtmani qabul qiladi, parvoz yo'nalishini hisoblaydi va eng yaqin stansiyadan dronni
+                  ishga tushiradi.
+                </p>
+              </div>
+              <article class="metric-card">
+                <small>12 daqiqa</small>
+                <strong><span class="count" data-target="12">0</span> daqiqa</strong>
+                <p>Shaharning istalgan nuqtasiga o'rtacha yetkazib berish vaqti.</p>
+              </article>
+              <article class="metric-card">
+                <small>25 km</small>
+                <strong><span class="count" data-target="25">0</span> km</strong>
+                <p>Bitta stansiyaning qamrov radiusi.</p>
+              </article>
+            </div>
+            <div class="scan-tags">
+              <div class="glass-tag gps-tag"><span class="green-dot"></span> GPS Aloqasi muvaffaqiyatli</div>
+              <div class="glass-tag altitude-tag">Balandlik: 15m</div>
+              <div class="scan-copy">
+                Dron startdan oldin manzil, yuk vazni, balandlik va xavfsizlik holatini avtomatik tekshiradi.
+              </div>
+            </div>
+          </section>
+
+          <section class="scene scene-payload" aria-label="Yuk va taqsimot tizimi">
+            <div class="payload-copy">
+              <p class="eyebrow">Aqlli og'irlik taqsimoti tizimi</p>
+              <h2>Yuk xavfsiz va muvozanatda.</h2>
+              <p>
+                Dron parvoz paytida og'irlik markazini avtomatik ravishda kalibrlaydi. 10 kg gacha bo'lgan yuklarni
+                tebranishlarsiz xavfsiz tashish.
+              </p>
+            </div>
+            <div class="payload-badge">
+              <small>Yuk vazni</small>
+              <strong>2.4 kg</strong>
+              <div class="balance-meter" aria-hidden="true"><span></span></div>
+              <em>Muvozanat: Ideal</em>
+            </div>
+          </section>
+
+          <section class="scene scene-safety" aria-label="Suniy intellekt navigatsiyasi">
+            <div class="weather-card">
+              <span class="pulse-dot"></span>
+              <div>
+                <small>Namlikdan himoya: IPX7</small>
+                <strong>Parvoz barqaror</strong>
+              </div>
+            </div>
+            <div class="safety-copy">
+              <p class="eyebrow">Sun'iy intellekt boshqaruvidagi navigatsiya</p>
+              <h2>AI navigatsiya shaharni 24/7 skanerlaydi.</h2>
+              <p>
+                Bizning avtopilotimiz shahar to'siqlarini 24/7 rejimida skanerlaydi, kuchli shamol va yomg'irda
+                yo'nalishni bir zumda moslashtiradi.
+              </p>
+            </div>
+          </section>
+
+          <section class="scene scene-final" aria-label="Buyurtma berish">
+            <div class="final-copy">
+              <h2>Yetkazib berish kelajagi shu yerda.</h2>
+              <p>
+                Birinchi droningizni ishga tushiring. DroneRoute avtomatik marshrut, mos dron tanlovi, narx hisobi va
+                jonli statusni bitta platformada birlashtiradi.
+              </p>
+            </div>
+            <div class="order-card">
+              <small>Yetkazib berish narxi - $2.49 dan boshlab</small>
+              <p class="order-note">Manzilni kiriting, posilka turini tanlang va DroneRoute parvoz rejasini hisoblaydi.</p>
+              <a class="order-button" href="#cinematic">Buyurtma berish</a>
+              <a class="route-button" href="#cinematic">Demo parvoz</a>
+            </div>
+            <footer class="scene-footer">
+              <span>DroneRoute 2026</span>
+              <span>Nodirbek</span>
+              <span>Avtonom shahar logistikasi</span>
+            </footer>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
