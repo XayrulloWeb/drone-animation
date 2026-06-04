@@ -76,6 +76,10 @@ svg {
   transform-origin: center center;
 }
 
+.no-motion-libraries #drone-canvas {
+  opacity: 1;
+}
+
 .pinned-scene::after {
   position: absolute;
   inset: 0;
